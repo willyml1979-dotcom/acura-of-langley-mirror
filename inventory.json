@@ -1,7 +1,7 @@
 {
   "dealership": "Acura Of Langley",
-  "generated_at": "2026-12-10T08:40:42",
-  "vehicle_count": 1142,
+  "generated_at": "2026-12-10T19:37:13",
+  "vehicle_count": 1147,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
@@ -6099,7 +6099,7 @@
     {
       "name": "ADX Platinum Elite A-SPEC2026 Acura",
       "vin": "3HDSA2H79TM100455",
-      "url": "https://willyml1979-dotcom.github.io/acura-of-langley-mirror/new/1d13ea114493.html",
+      "url": "https://willyml1979-dotcom.github.io/acura-of-langley-mirror/new/4dbea2f7151a.html",
       "condition": "new"
     },
     {
@@ -6116,20 +6116,8 @@
     },
     {
       "name": "ADX Platinum Elite A-SPEC2026 Acura",
-      "vin": "3HDSA2H76TM100784",
-      "url": "https://willyml1979-dotcom.github.io/acura-of-langley-mirror/new/d25886da0ac6.html",
-      "condition": "new"
-    },
-    {
-      "name": "ADX Platinum Elite A-SPEC2026 Acura",
       "vin": "3HDSA2H79TM101430",
       "url": "https://willyml1979-dotcom.github.io/acura-of-langley-mirror/new/fb0f893ce16e.html",
-      "condition": "new"
-    },
-    {
-      "name": "ADX A-SPEC2026 Acura",
-      "vin": "3HDSA2H52TM101638",
-      "url": "https://willyml1979-dotcom.github.io/acura-of-langley-mirror/new/729c79514dca.html",
       "condition": "new"
     },
     {
@@ -6193,12 +6181,6 @@
       "condition": "new"
     },
     {
-      "name": "ADX Platinum Elite A-SPEC2026 Acura",
-      "vin": "3HDSA2H77TM101457",
-      "url": "https://willyml1979-dotcom.github.io/acura-of-langley-mirror/new/ca5eef07718e.html",
-      "condition": "new"
-    },
-    {
       "name": "ADX A-SPEC2026 Acura",
       "vin": "3HDSA2H51TM101940",
       "url": "https://willyml1979-dotcom.github.io/acura-of-langley-mirror/new/4095072c9bf6.html",
@@ -6224,12 +6206,6 @@
     },
     {
       "name": "ADX Platinum Elite A-SPEC2026 Acura",
-      "vin": "3HDSA2H73TM101732",
-      "url": "https://willyml1979-dotcom.github.io/acura-of-langley-mirror/new/ec8c7aaad1c6.html",
-      "condition": "new"
-    },
-    {
-      "name": "ADX Platinum Elite A-SPEC2026 Acura",
       "vin": "3HDSA2H71TM101826",
       "url": "https://willyml1979-dotcom.github.io/acura-of-langley-mirror/new/cfed897797b7.html",
       "condition": "new"
@@ -6238,12 +6214,6 @@
       "name": "ADX Platinum Elite A-SPEC2026 Acura",
       "vin": "3HDSA2H75TM101831",
       "url": "https://willyml1979-dotcom.github.io/acura-of-langley-mirror/new/e39ed3ffa036.html",
-      "condition": "new"
-    },
-    {
-      "name": "ADX A-SPEC2026 Acura",
-      "vin": "3HDSA2H55TM102332",
-      "url": "https://willyml1979-dotcom.github.io/acura-of-langley-mirror/new/bbc30ddc226b.html",
       "condition": "new"
     },
     {
@@ -6308,12 +6278,6 @@
     },
     {
       "name": "ADX A-SPEC2026 Acura",
-      "vin": "3HDSA2H51TM103140",
-      "url": "https://willyml1979-dotcom.github.io/acura-of-langley-mirror/new/a84773b37085.html",
-      "condition": "new"
-    },
-    {
-      "name": "ADX A-SPEC2026 Acura",
       "vin": "3HDSA2H53TM103186",
       "url": "https://willyml1979-dotcom.github.io/acura-of-langley-mirror/new/2aef58bd2e24.html",
       "condition": "new"
@@ -6340,12 +6304,6 @@
       "name": "ADX A-SPEC2026 Acura",
       "vin": "3HDSA2H55TM102699",
       "url": "https://willyml1979-dotcom.github.io/acura-of-langley-mirror/new/0e9593383452.html",
-      "condition": "new"
-    },
-    {
-      "name": "ADX Platinum Elite A-SPEC2026 Acura",
-      "vin": "3HDSA2H75TM102879",
-      "url": "https://willyml1979-dotcom.github.io/acura-of-langley-mirror/new/de238b593931.html",
       "condition": "new"
     },
     {
@@ -6494,6 +6452,12 @@
     },
     {
       "name": "ADX Platinum Elite A-SPEC2026 Acura",
+      "vin": "3HDSA2H76TM103801",
+      "url": "https://willyml1979-dotcom.github.io/acura-of-langley-mirror/new/e66e95ace56f.html",
+      "condition": "new"
+    },
+    {
+      "name": "ADX Platinum Elite A-SPEC2026 Acura",
       "vin": "3HDSA2H78TM104111",
       "url": "https://willyml1979-dotcom.github.io/acura-of-langley-mirror/new/52c54059f40f.html",
       "condition": "new"
@@ -6560,6 +6524,12 @@
     },
     {
       "name": "ADX A-SPEC2026 Acura",
+      "vin": "3HDSA2H56TM104400",
+      "url": "https://willyml1979-dotcom.github.io/acura-of-langley-mirror/new/0eaa42d4e939.html",
+      "condition": "new"
+    },
+    {
+      "name": "ADX A-SPEC2026 Acura",
       "vin": "3HDSA2H50TM104280",
       "url": "https://willyml1979-dotcom.github.io/acura-of-langley-mirror/new/14bae42c75a4.html",
       "condition": "new"
@@ -6596,6 +6566,12 @@
     },
     {
       "name": "ADX A-SPEC2026 Acura",
+      "vin": "3HDSA2H58TM104320",
+      "url": "https://willyml1979-dotcom.github.io/acura-of-langley-mirror/new/158fddee8303.html",
+      "condition": "new"
+    },
+    {
+      "name": "ADX A-SPEC2026 Acura",
       "vin": "3HDSA2H57TM104454",
       "url": "https://willyml1979-dotcom.github.io/acura-of-langley-mirror/new/9f71cf55ff3b.html",
       "condition": "new"
@@ -6604,6 +6580,12 @@
       "name": "ADX Platinum Elite A-SPEC2026 Acura",
       "vin": "3HDSA2H77TM104410",
       "url": "https://willyml1979-dotcom.github.io/acura-of-langley-mirror/new/a69237dfe7ec.html",
+      "condition": "new"
+    },
+    {
+      "name": "ADX Platinum Elite A-SPEC2026 Acura",
+      "vin": "3HDSA2H74TM104686",
+      "url": "https://willyml1979-dotcom.github.io/acura-of-langley-mirror/new/a25feec886a8.html",
       "condition": "new"
     },
     {
@@ -6616,6 +6598,18 @@
       "name": "ADX Platinum Elite A-SPEC2026 Acura",
       "vin": "3HDSA2H77TM104679",
       "url": "https://willyml1979-dotcom.github.io/acura-of-langley-mirror/new/787f5901fe5c.html",
+      "condition": "new"
+    },
+    {
+      "name": "ADX A-SPEC2026 Acura",
+      "vin": "3HDSA2H57TM104714",
+      "url": "https://willyml1979-dotcom.github.io/acura-of-langley-mirror/new/f92e3820392d.html",
+      "condition": "new"
+    },
+    {
+      "name": "ADX A-SPEC2026 Acura",
+      "vin": "3HDSA2H59TM104908",
+      "url": "https://willyml1979-dotcom.github.io/acura-of-langley-mirror/new/f5f3c552f608.html",
       "condition": "new"
     },
     {
@@ -6697,6 +6691,12 @@
       "condition": "new"
     },
     {
+      "name": "Integra Elite A-Spec CVT2026 Acura",
+      "vin": "19UDE4H67TA800992",
+      "url": "https://willyml1979-dotcom.github.io/acura-of-langley-mirror/new/41892345a47e.html",
+      "condition": "new"
+    },
+    {
       "name": "MDX A-SPEC2026 Acura",
       "vin": "5J8YE1H0XTL800744",
       "url": "https://willyml1979-dotcom.github.io/acura-of-langley-mirror/new/68eefaf9328c.html",
@@ -6709,12 +6709,6 @@
       "condition": "new"
     },
     {
-      "name": "MDX Type S Ultra2026 Acura",
-      "vin": "5J8YD8H86TL800032",
-      "url": "https://willyml1979-dotcom.github.io/acura-of-langley-mirror/new/1c480fa4a60c.html",
-      "condition": "new"
-    },
-    {
       "name": "MDX A-SPEC2026 Acura",
       "vin": "5J8YE1H05TL801932",
       "url": "https://willyml1979-dotcom.github.io/acura-of-langley-mirror/new/1843ce41c468.html",
@@ -6723,7 +6717,7 @@
     {
       "name": "MDX A-SPEC2026 Acura",
       "vin": "5J8YE1H01TL801751",
-      "url": "https://willyml1979-dotcom.github.io/acura-of-langley-mirror/new/85e6cd48d6fb.html",
+      "url": "https://willyml1979-dotcom.github.io/acura-of-langley-mirror/new/4303e20385f5.html",
       "condition": "new"
     },
     {
@@ -6739,12 +6733,6 @@
       "condition": "new"
     },
     {
-      "name": "MDX A-SPEC2026 Acura",
-      "vin": "5J8YE1H01TL803127",
-      "url": "https://willyml1979-dotcom.github.io/acura-of-langley-mirror/new/acb82aeecebf.html",
-      "condition": "new"
-    },
-    {
       "name": "MDX Type S Ultra2026 Acura",
       "vin": "5J8YD8H89TL800218",
       "url": "https://willyml1979-dotcom.github.io/acura-of-langley-mirror/new/4b7bd53b8b53.html",
@@ -6757,21 +6745,9 @@
       "condition": "new"
     },
     {
-      "name": "MDX Platinum Elite2026 Acura",
-      "vin": "5J8YE1H9XTL803772",
-      "url": "https://willyml1979-dotcom.github.io/acura-of-langley-mirror/new/48faf60b1b15.html",
-      "condition": "new"
-    },
-    {
       "name": "MDX A-SPEC2026 Acura",
       "vin": "5J8YE1H06TL803558",
       "url": "https://willyml1979-dotcom.github.io/acura-of-langley-mirror/new/a755fc559af0.html",
-      "condition": "new"
-    },
-    {
-      "name": "MDX Platinum Elite2026 Acura",
-      "vin": "5J8YE1H93TL804018",
-      "url": "https://willyml1979-dotcom.github.io/acura-of-langley-mirror/new/24b51bbd33ff.html",
       "condition": "new"
     },
     {
@@ -6829,15 +6805,15 @@
       "condition": "new"
     },
     {
-      "name": "MDX Platinum Elite2026 Acura",
-      "vin": "5J8YE1H90TL805658",
-      "url": "https://willyml1979-dotcom.github.io/acura-of-langley-mirror/new/cc6690a54ec4.html",
-      "condition": "new"
-    },
-    {
       "name": "MDX A-SPEC2026 Acura",
       "vin": "5J8YE1H01TL805489",
       "url": "https://willyml1979-dotcom.github.io/acura-of-langley-mirror/new/135f7521519a.html",
+      "condition": "new"
+    },
+    {
+      "name": "MDX Platinum Elite2026 Acura",
+      "vin": "5J8YE1H9XTL805649",
+      "url": "https://willyml1979-dotcom.github.io/acura-of-langley-mirror/new/b82bb7a3f6e3.html",
       "condition": "new"
     },
     {
@@ -6850,6 +6826,12 @@
       "name": "MDX A-SPEC2026 Acura",
       "vin": "5J8YE1H01TL805606",
       "url": "https://willyml1979-dotcom.github.io/acura-of-langley-mirror/new/a8c903fb5980.html",
+      "condition": "new"
+    },
+    {
+      "name": "MDX A-SPEC2026 Acura",
+      "vin": "5J8YE1H02TL805629",
+      "url": "https://willyml1979-dotcom.github.io/acura-of-langley-mirror/new/1a1b10f3fc97.html",
       "condition": "new"
     },
     {
@@ -6877,15 +6859,15 @@
       "condition": "new"
     },
     {
-      "name": "MDX Platinum Elite2026 Acura",
-      "vin": "5J8YE1H92TL806178",
-      "url": "https://willyml1979-dotcom.github.io/acura-of-langley-mirror/new/b518c34b54e2.html",
+      "name": "MDX Type S Ultra2026 Acura",
+      "vin": "5J8YD8H85TL800510",
+      "url": "https://willyml1979-dotcom.github.io/acura-of-langley-mirror/new/99ada26bcdad.html",
       "condition": "new"
     },
     {
       "name": "MDX Platinum Elite2026 Acura",
-      "vin": "5J8YE1H98TL806069",
-      "url": "https://willyml1979-dotcom.github.io/acura-of-langley-mirror/new/3e9dc96ae989.html",
+      "vin": "5J8YE1H92TL806178",
+      "url": "https://willyml1979-dotcom.github.io/acura-of-langley-mirror/new/b518c34b54e2.html",
       "condition": "new"
     },
     {
@@ -6898,6 +6880,60 @@
       "name": "MDX A-SPEC2026 Acura",
       "vin": "5J8YE1H03TL805607",
       "url": "https://willyml1979-dotcom.github.io/acura-of-langley-mirror/new/87d0f116e355.html",
+      "condition": "new"
+    },
+    {
+      "name": "MDX Type S Ultra2026 Acura",
+      "vin": "5J8YD8H8XTL800440",
+      "url": "https://willyml1979-dotcom.github.io/acura-of-langley-mirror/new/081d80068ea8.html",
+      "condition": "new"
+    },
+    {
+      "name": "MDX Platinum Elite2026 Acura",
+      "vin": "5J8YE1H99TL804539",
+      "url": "https://willyml1979-dotcom.github.io/acura-of-langley-mirror/new/a26af7938c55.html",
+      "condition": "new"
+    },
+    {
+      "name": "MDX Platinum Elite2026 Acura",
+      "vin": "5J8YE1H9XTL806123",
+      "url": "https://willyml1979-dotcom.github.io/acura-of-langley-mirror/new/16e6891211ed.html",
+      "condition": "new"
+    },
+    {
+      "name": "MDX Type S Ultra2026 Acura",
+      "vin": "5J8YD8H81TL800438",
+      "url": "https://willyml1979-dotcom.github.io/acura-of-langley-mirror/new/668c494bd7b0.html",
+      "condition": "new"
+    },
+    {
+      "name": "MDX Platinum Elite2026 Acura",
+      "vin": "5J8YE1H94TL806134",
+      "url": "https://willyml1979-dotcom.github.io/acura-of-langley-mirror/new/daee47dfaaab.html",
+      "condition": "new"
+    },
+    {
+      "name": "MDX A-SPEC2026 Acura",
+      "vin": "5J8YE1H02TL805999",
+      "url": "https://willyml1979-dotcom.github.io/acura-of-langley-mirror/new/7957291adffa.html",
+      "condition": "new"
+    },
+    {
+      "name": "MDX Type S Ultra2026 Acura",
+      "vin": "5J8YD8H88TL800484",
+      "url": "https://willyml1979-dotcom.github.io/acura-of-langley-mirror/new/e7c9bf99eddd.html",
+      "condition": "new"
+    },
+    {
+      "name": "MDX Type S Ultra2026 Acura",
+      "vin": "5J8YD8H8XTL800485",
+      "url": "https://willyml1979-dotcom.github.io/acura-of-langley-mirror/new/153830e1d403.html",
+      "condition": "new"
+    },
+    {
+      "name": "MDX Platinum Elite2026 Acura",
+      "vin": "5J8YE1H98TL805875",
+      "url": "https://willyml1979-dotcom.github.io/acura-of-langley-mirror/new/928a6367a12a.html",
       "condition": "new"
     },
     {
@@ -6916,12 +6952,6 @@
       "name": "RDX A-SPEC2026 Acura",
       "vin": "5J8TC2H64TL801592",
       "url": "https://willyml1979-dotcom.github.io/acura-of-langley-mirror/new/d028292b3808.html",
-      "condition": "new"
-    },
-    {
-      "name": "RDX Platinum Elite A-SPEC2026 Acura",
-      "vin": "5J8TC2H87TL802592",
-      "url": "https://willyml1979-dotcom.github.io/acura-of-langley-mirror/new/5c1b05e0246a.html",
       "condition": "new"
     },
     {
